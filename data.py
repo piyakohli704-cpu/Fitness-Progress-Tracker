@@ -10,7 +10,7 @@ st.set_page_config(
 )
 # LOAD DATASET
 #df = pd.read_csv("gym_cleaned.csv")
-df = pd.read_csv(r"C:\Users\Piya Kohli\Downloads\gym_cleaned.csv")
+df = pd.read_csv("gym_cleaned.csv")
 df["Workout_Type"] = df["Workout_Type"].str.strip()
 # SIDEBAR MENU
 
